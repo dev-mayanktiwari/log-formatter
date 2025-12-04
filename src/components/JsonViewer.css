@@ -1,0 +1,283 @@
+.json-viewer {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.json-viewer-controls {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.json-control-btn {
+  padding: 6px 12px;
+  background: #2d2d2d;
+  color: #d4d4d4;
+  border: 1px solid #4d4d4d;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.json-control-btn:hover {
+  background: #3d3d3d;
+  border-color: #667eea;
+  color: #667eea;
+}
+
+.json-viewer-wrapper {
+  background-color: #1e1e1e;
+  border-radius: 6px;
+  overflow: auto;
+  flex: 1;
+  min-height: 0;
+  padding: 20px;
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  line-height: 1.6;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  max-width: 100%;
+  /* Smooth scrolling */
+  scroll-behavior: smooth;
+  /* Better scrollbar styling */
+}
+
+.json-viewer-wrapper::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+.json-viewer-wrapper::-webkit-scrollbar-track {
+  background: #1a1a1a;
+  border-radius: 6px;
+}
+
+.json-viewer-wrapper::-webkit-scrollbar-thumb {
+  background: #4d4d4d;
+  border-radius: 6px;
+}
+
+.json-viewer-wrapper::-webkit-scrollbar-thumb:hover {
+  background: #667eea;
+}
+
+.json-tree {
+  color: #d4d4d4;
+}
+
+.json-toggle {
+  cursor: pointer;
+  user-select: none;
+  margin-right: 4px;
+  color: #667eea;
+  font-size: 12px;
+  display: inline-block;
+  width: 16px;
+}
+
+.json-toggle:hover {
+  color: #764ba2;
+}
+
+.json-key {
+  color: #9cdcfe;
+  font-weight: 500;
+}
+
+.json-string {
+  color: #ce9178;
+}
+
+.json-number {
+  color: #b5cea8;
+}
+
+.json-boolean {
+  color: #569cd6;
+}
+
+.json-null {
+  color: #569cd6;
+  font-style: italic;
+}
+
+.json-bracket,
+.json-brace {
+  color: #d4d4d4;
+  font-weight: bold;
+}
+
+.json-colon {
+  color: #d4d4d4;
+  margin: 0 4px;
+}
+
+.json-comma {
+  color: #d4d4d4;
+}
+
+.json-count {
+  color: #858585;
+  font-size: 11px;
+  margin-left: 8px;
+  font-style: italic;
+}
+
+.json-item {
+  margin: 2px 0;
+}
+
+.json-content {
+  margin-top: 4px;
+  margin-bottom: 4px;
+}
+
+.json-truncated {
+  color: #858585;
+  font-size: 11px;
+  font-style: italic;
+}
+
+.json-fallback {
+  background: #1e1e1e;
+  color: #d4d4d4;
+  padding: 20px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-family: 'Courier New', monospace;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  overflow-x: auto;
+  line-height: 1.6;
+}
+
+.json-viewer-info {
+  margin-top: 15px;
+  padding: 10px;
+  background: #2d2d2d;
+  border-radius: 4px;
+  border-left: 3px solid #667eea;
+}
+
+.info-item {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.info-label {
+  color: #667eea;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.info-text {
+  color: #d4d4d4;
+  font-size: 12px;
+}
+
+.copy-btn {
+  padding: 6px 12px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.copy-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.4);
+}
+
+.json-search-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  background: #2d2d2d;
+  border-radius: 4px;
+  margin-bottom: 10px;
+  border: 1px solid #4d4d4d;
+}
+
+.json-search-input {
+  flex: 1;
+  padding: 6px 12px;
+  background: #1a1a1a;
+  border: 1px solid #4d4d4d;
+  border-radius: 4px;
+  color: #d4d4d4;
+  font-size: 13px;
+  font-family: inherit;
+}
+
+.json-search-input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.json-search-results {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #858585;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.json-search-nav {
+  padding: 4px 8px;
+  background: #3d3d3d;
+  border: 1px solid #4d4d4d;
+  border-radius: 4px;
+  color: #d4d4d4;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.json-search-nav:hover {
+  background: #4d4d4d;
+  border-color: #667eea;
+  color: #667eea;
+}
+
+.json-search-close {
+  padding: 4px 8px;
+  background: transparent;
+  border: none;
+  color: #858585;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.2s ease;
+}
+
+.json-search-close:hover {
+  color: #ff6b6b;
+}
+
+.search-highlight {
+  background-color: rgba(255, 235, 59, 0.4);
+  color: inherit;
+  padding: 1px 2px;
+  border-radius: 2px;
+  font-weight: normal;
+}
+
+.search-highlight-current {
+  background-color: rgba(255, 235, 59, 0.8) !important;
+  font-weight: bold !important;
+  box-shadow: 0 0 4px rgba(255, 235, 59, 0.6);
+  outline: 2px solid rgba(255, 235, 59, 0.8);
+  outline-offset: 1px;
+}
